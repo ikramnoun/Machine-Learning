@@ -1,6 +1,6 @@
 # Machine-Learning
 Basic tasks in Machine Learning
-#1_Salary Prediction using Linear Regression
+# 1_Salary Prediction using Linear Regression
 A machine learning project that predicts employee salaries based on years of work experience using a Linear Regression model.
 2_Startup Profit Prediction using Multi Gradient Descent
 A machine learning project that predicts startup profits based on research and development spending, administration costs, marketing expenses, and company location.
