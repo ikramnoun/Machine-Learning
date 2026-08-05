@@ -28,3 +28,10 @@ Basic Machine Learning Projects
 
 - **8. Concrete Strength Prediction**
   - Predicts 28-day concrete compressive strength using Linear Regression.
+
+- **9. Non-Parametric Density Estimation using KNN and Parzen Window Methods**
+  - Implements KNN and Parzen Window density estimation, featuring 1D and 2D probability density estimation, and analysis of the effects of neighborhood size, sample size, and kernel bandwidth.
+
+- **10. Expectation-Maximization (EM) Algorithm for Coin Toss Parameter Estimation**
+  - Expectation-Maximization (EM) algorithm for estimating the biases of two hidden coins from unlabeled coin toss data through iterative parameter optimization.
+    
